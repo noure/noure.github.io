@@ -87,5 +87,6 @@ classes: wide
 
 ## Voir aussi
 
+- [Les grands classiques de MPSI : 32 problèmes corrigés](/grands-classiques/)
 - [Théorie des graphes](/graphes/)
 - [Programmation en Python](/python/)

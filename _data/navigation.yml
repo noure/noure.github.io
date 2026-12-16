@@ -1,6 +1,8 @@
 main:
   - title: "MPSI"
     url: /mpsi/
+  - title: "Classiques"
+    url: /grands-classiques/
   - title: "Physique"
     url: /physique/
   - title: "Graphes"
