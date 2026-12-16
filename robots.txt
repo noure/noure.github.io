@@ -8,6 +8,8 @@ Allow: /
 Allow: /_pages/
 Allow: /bac/
 Allow: /mpsi/
+Allow: /grands-classiques/
+Allow: /problemes-mpsi-mp/
 Allow: /physique/
 Allow: /graphes/
 Allow: /python/
