@@ -3,6 +3,8 @@ main:
     url: /mpsi/
   - title: "Classiques"
     url: /grands-classiques/
+  - title: "Problèmes"
+    url: /problemes-mpsi-mp/
   - title: "Physique"
     url: /physique/
   - title: "Graphes"
