@@ -10,8 +10,8 @@ header:
   actions:
     - label: "Sciences maths (BAC)"
       url: "/bac/"
-    - label: "Maths supérieures"
-      url: "/superieur/"
+    - label: "Mathématiques MPSI"
+      url: "/mpsi/"
 ---
 
 Bienvenue sur « Mathématiques par les problèmes ».
@@ -24,12 +24,12 @@ Bienvenue sur « Mathématiques par les problèmes ».
 Ce site propose des ressources en mathématiques, classées par niveaux :
 
 - Sciences maths (BAC) — fiches de cours et exercices.
-- Maths supérieures — contenus pour classes prépas, licence, etc.
+- Mathématiques MPSI — cours, TD, devoirs libres et surveillés, théorie des graphes, Python.
 
 Accès rapide :
 
 - [Accéder à la page BAC]({{ "/bac/" | relative_url }})
-- [Accéder à la page Maths supérieures]({{ "/superieur/" | relative_url }})
+- [Accéder à la page MPSI]({{ "/mpsi/" | relative_url }})
 
 Derniers articles :
 

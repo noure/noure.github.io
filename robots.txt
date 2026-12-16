@@ -7,7 +7,9 @@ Allow: /
 # Autoriser l'indexation complète
 Allow: /_pages/
 Allow: /bac/
-Allow: /superieur/
+Allow: /mpsi/
+Allow: /graphes/
+Allow: /python/
 Allow: /assets/
 
 # Bloquer les fichiers système

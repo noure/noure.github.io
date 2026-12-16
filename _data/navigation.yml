@@ -1,5 +1,9 @@
 main:
-  - title: "Maths supérieures"
-    url: /superieur/
+  - title: "MPSI"
+    url: /mpsi/
+  - title: "Théorie des graphes"
+    url: /graphes/
+  - title: "Python"
+    url: /python/
   - title: "Sciences maths (BAC)"
     url: /bac/
