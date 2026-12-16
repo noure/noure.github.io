@@ -8,6 +8,7 @@ Allow: /
 Allow: /_pages/
 Allow: /bac/
 Allow: /mpsi/
+Allow: /physique/
 Allow: /graphes/
 Allow: /python/
 Allow: /assets/

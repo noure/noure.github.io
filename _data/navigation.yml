@@ -1,6 +1,8 @@
 main:
   - title: "MPSI"
     url: /mpsi/
+  - title: "Physique"
+    url: /physique/
   - title: "Graphes"
     url: /graphes/
   - title: "Python"
