@@ -1,38 +1,59 @@
 ---
-layout: home
-title: "Mathématiques BAC Maroc & Classes Préparatoires"
-description: "Ressources gratuites de mathématiques pour BAC Maroc Sciences Maths et Classes Préparatoires MPSI/MP. Cours, exercices corrigés, fiches et annales par Noureddine LABIHI."
-excerpt: "Cours et exercices corrigés pour BAC Maroc Sciences Maths et Classes Préparatoires. Algèbre, Analyse, Géométrie, Probabilités."
-keywords: "mathématiques, bac maroc, sciences maths, classes préparatoires, MPSI, MP, cours gratuits, exercices corrigés"
+layout: splash
+title: "Mathématiques par les problèmes"
+description: "Cours, TD, devoirs et problèmes corrigés en PDF, du BAC Sciences Maths à la MPSI : mathématiques, physique-chimie, théorie des graphes et Python. Par Noureddine LABIHI."
+excerpt: "Cours, exercices et problèmes corrigés, du BAC Sciences Maths à la MPSI."
+keywords: "mathématiques, MPSI, MP, classes préparatoires, problèmes corrigés, bac maroc, sciences maths, physique-chimie, exercices corrigés"
 header:
-  overlay_image: "/_pages/images/ico.jpg"
-  overlay_filter: 0.3
+  overlay_color: "#1b2a41"
   actions:
-    - label: "Sciences maths (BAC)"
-      url: "/bac/"
-    - label: "Mathématiques MPSI"
+    - label: "Les grands classiques"
+      url: "/grands-classiques/"
+    - label: "Cours de MPSI"
       url: "/mpsi/"
+feature_row:
+  - title: "Mathématiques MPSI"
+    excerpt: "Le programme leçon par leçon : cours, TD, TD de calcul, devoir libre et devoir surveillé."
+    url: "/mpsi/"
+    btn_label: "Voir les leçons"
+    btn_class: "btn--primary"
+  - title: "Les grands classiques"
+    excerpt: "32 problèmes corrigés en analyse, algèbre, algèbre bilinéaire et probabilités, chacun avec sa note historique."
+    url: "/grands-classiques/"
+    btn_label: "Voir les problèmes"
+    btn_class: "btn--primary"
+  - title: "Physique-chimie MPSI"
+    excerpt: "Mécanique, électricité, optique, thermodynamique, chimie : cours, TD, devoirs et TP."
+    url: "/physique/"
+    btn_label: "Voir la physique"
+    btn_class: "btn--primary"
+feature_row2:
+  - title: "Sciences maths (BAC)"
+    excerpt: "Fiches de cours et exercices pour le baccalauréat marocain, section Sciences Mathématiques."
+    url: "/bac/"
+    btn_label: "Voir les fiches"
+    btn_class: "btn--inverse"
+  - title: "Théorie des graphes"
+    excerpt: "Les notions et les résultats essentiels sur les graphes, en PDF."
+    url: "/graphes/"
+    btn_label: "Voir les graphes"
+    btn_class: "btn--inverse"
+  - title: "Python"
+    excerpt: "Programmation en Python, avec les fichiers de code des TP."
+    url: "/python/"
+    btn_label: "Voir Python"
+    btn_class: "btn--inverse"
 ---
 
-Bienvenue sur « Mathématiques par les problèmes ».
+## Classes préparatoires
+
+{% include feature_row %}
+
+## Aussi sur le site
+
+{% include feature_row id="feature_row2" %}
 
 <div class="notice--warning" style="margin:1rem 0; padding:0.75rem 1rem">
-  <strong>Note :</strong> le site est en cours de construction ; certains documents PDF peuvent contenir des erreurs. 
-  N’hésitez pas à me signaler toute correction à <a href="mailto:nour.coding@gmail.com">nour.coding@gmail.com</a>.
+  <strong>Note :</strong> le site est en cours de construction ; certains documents PDF peuvent contenir des erreurs.
+  Toute correction est la bienvenue : <a href="mailto:nour.coding@gmail.com">nour.coding@gmail.com</a>.
 </div>
-
-Ce site propose des ressources en mathématiques, classées par niveaux :
-
-- Sciences maths (BAC) — fiches de cours et exercices.
-- Mathématiques MPSI — cours, TD, devoirs libres et surveillés, théorie des graphes, Python.
-
-Accès rapide :
-
-- [Accéder à la page BAC]({{ "/bac/" | relative_url }})
-- [Accéder à la page MPSI]({{ "/mpsi/" | relative_url }})
-
-Derniers articles :
-
-Les billets récents s’affichent ci‑dessous automatiquement (layout « home » du thème Minimal Mistakes).
-
-
