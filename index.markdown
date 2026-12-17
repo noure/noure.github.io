@@ -18,7 +18,7 @@ feature_row:
     btn_label: "Voir les leçons"
     btn_class: "btn--primary"
   - title: "Les grands classiques"
-    excerpt: "32 problèmes corrigés en analyse, algèbre, algèbre bilinéaire et probabilités, chacun avec sa note historique."
+    excerpt: "99 problèmes corrigés en analyse, algèbre, arithmétique, algèbre bilinéaire, probabilités, séries, intégrales et combinatoire, chacun avec sa note historique."
     url: "/grands-classiques/"
     btn_label: "Voir les problèmes"
     btn_class: "btn--primary"
