@@ -1,7 +1,7 @@
 main:
-  - title: "Mathématiques"
+  - title: "MPSI"
     children:
-      - title: "MPSI"
+      - title: "Cours & TD"
         url: /mpsi/
       - title: "Classiques"
         url: /grands-classiques/
