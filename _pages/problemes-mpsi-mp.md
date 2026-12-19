@@ -82,5 +82,4 @@ toc: false
 <li><a href="/assets/pdf/problemes-mpsi-mp/05_concours/04_produits-scalaires-et-probleme-des-moments.pdf" target="_blank" rel="noopener"><strong>Produits scalaires et problème des moments</strong></a><br>À quelle condition une suite de réels \((s_0,\dots,s_{2n})\) est-elle la suite des moments d&#x27;une variable aléatoire ? La réponse passe par les produits scalaires sur l&#x27;espace des polynômes et les matrices de Hankel.</li>
 <li><a href="/assets/pdf/problemes-mpsi-mp/05_concours/05_approximation-d-un-endomorphisme-symetrique-par-un-endomorphisme-de-rang-1.pdf" target="_blank" rel="noopener"><strong>Approximation d&#x27;un endomorphisme symétrique par un endomorphisme de rang 1</strong></a><br>Quelle est la meilleure approximation d&#x27;un endomorphisme symétrique par un endomorphisme symétrique positif de rang au plus 1 ? Trace, théorème spectral et projection dans un espace euclidien d&#x27;endomorphismes.</li>
 </ol>
-<p><small>Énoncés d'après <a href="https://www.jfcossutta.fr/" target="_blank" rel="noopener">J.-F. Cossutta</a>, usage non commercial.</small></p>
 </div>

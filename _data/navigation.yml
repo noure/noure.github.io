@@ -1,15 +1,25 @@
 main:
-  - title: "MPSI"
-    url: /mpsi/
-  - title: "Classiques"
-    url: /grands-classiques/
-  - title: "Problèmes"
-    url: /problemes-mpsi-mp/
+  - title: "Mathématiques"
+    children:
+      - title: "MPSI"
+        url: /mpsi/
+      - title: "Classiques"
+        url: /grands-classiques/
+      - title: "Problèmes"
+        url: /problemes-mpsi-mp/
+  - title: "MP"
+    children:
+      - title: "Cours"
+        url: /mp/cours/
+      - title: "Devoirs"
+        url: /mp/devoirs/
   - title: "Physique"
     url: /physique/
-  - title: "Graphes"
-    url: /graphes/
-  - title: "Python"
-    url: /python/
+  - title: "Informatique"
+    children:
+      - title: "Graphes"
+        url: /graphes/
+      - title: "Python"
+        url: /python/
   - title: "BAC"
     url: /bac/
