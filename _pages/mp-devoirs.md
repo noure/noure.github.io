@@ -1,12 +1,12 @@
 ---
 layout: single
 title: "Mathématiques MP — Devoirs"
-description: "Devoirs libres (DL) et devoirs surveillés (DS) de mathématiques en MP/MP* dans le style des épreuves de l'École Polytechnique (X), corrigés en PDF."
+description: "Devoirs libres (DL) et devoirs surveillés (DS) de mathématiques en MP/MP*, corrigés en PDF."
 permalink: /mp/devoirs/
 classes: wide
 ---
 
-Recueil de **64 devoirs** (**32 DL** et **32 DS**, 372 pages) — un devoir libre et un devoir surveillé pour chacune des 32 leçons — conçus dans le schéma des épreuves de l'**École Polytechnique (X)** avec **20 à 33 questions** progressives et leur **corrigé complet** en fin de document.
+Recueil de **64 devoirs** (**32 DL** et **32 DS**, 372 pages) — un devoir libre et un devoir surveillé pour chacune des 32 leçons — avec **20 à 33 questions** progressives et leur **corrigé complet** en fin de document.
 
 ## Algèbre linéaire, réduction et espaces euclidiens / hermitiens
 
