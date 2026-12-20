@@ -12,8 +12,8 @@ google_site_verification: "YM77L9dBEOI1W9JVgI1QF3deGDkjlUD5A3heu5rf4f4"
 
 # Définitions du site
 title: "Mathématiques par les problèmes"
-subtitle: "BAC Maroc Sciences Maths & Classes Préparatoires"
-description: "Ressources de mathématiques pour BAC Maroc Sciences Maths et Classes Préparatoires MPSI/MP. Cours, exercices corrigés, problèmes et annales par Noureddine LABIHI."
+subtitle: "Classes Préparatoires MPSI / MP & BAC Sciences Maths"
+description: "Ressources pour Classes Préparatoires MPSI/MP et BAC Sciences Maths : mathématiques, physique-chimie, informatique (graphes, Python), cours, essentiels, TD et devoirs corrigés par Noureddine LABIHI."
 url: "https://noure.github.io"
 baseurl: ""
 logo: ./_pages/images/ico.jpg
@@ -37,7 +37,7 @@ social:
 
 author:
   name: "Noureddine LABIHI"
-  bio: "Passionné de mathématiques, je partage des ressources pour BAC Maroc et Classes Préparatoires"
+  bio: "Passionné de mathématiques et d'informatique, je partage des ressources pour les Classes Préparatoires (MPSI/MP) et le BAC Sciences Maths"
   avatar: "/_pages/images/ico.jpg"
   links:
     - label: "Email"

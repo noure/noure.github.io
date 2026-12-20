@@ -1,8 +1,8 @@
 ---
 layout: splash
 title: "Mathématiques par les problèmes"
-description: "Cours, TD, devoirs et problèmes corrigés en PDF, du BAC Sciences Maths à la MPSI : mathématiques, physique-chimie, théorie des graphes et Python. Par Noureddine LABIHI."
-excerpt: "Cours, exercices et problèmes corrigés, du BAC Sciences Maths à la MPSI."
+description: "Cours, essentiels, TD, devoirs et problèmes corrigés en PDF pour MPSI, MP et BAC Sciences Maths : mathématiques, physique-chimie, théorie des graphes et Python. Par Noureddine LABIHI."
+excerpt: "Cours, essentiels, devoirs et problèmes corrigés : MPSI, MP, Informatique et BAC Sciences Maths."
 keywords: "mathématiques, MPSI, MP, classes préparatoires, problèmes corrigés, bac maroc, sciences maths, physique-chimie, exercices corrigés"
 header:
   overlay_color: "#1b2a41"
