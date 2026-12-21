@@ -1,64 +1,85 @@
 ---
 layout: splash
 title: "Mathématiques par les problèmes"
-description: "Cours, essentiels, TD, devoirs et problèmes corrigés en PDF pour MPSI, MP et BAC Sciences Maths : mathématiques, physique-chimie, théorie des graphes et Python. Par Noureddine LABIHI."
-excerpt: "Cours, essentiels, devoirs et problèmes corrigés : MPSI, MP, Informatique et BAC Sciences Maths."
-keywords: "mathématiques, MPSI, MP, classes préparatoires, problèmes corrigés, bac maroc, sciences maths, physique-chimie, exercices corrigés"
+description: "Cours, essentiels, TD, devoirs et problèmes corrigés en PDF pour MPSI, MP, SI, Informatique et BAC Sciences Maths. Par Noureddine LABIHI."
+excerpt: "Cours complets, fiches Essentiel, TD, DL/DS et problèmes corrigés — MPSI, MP, Physique, SI, Informatique et BAC."
+keywords: "mathématiques, MPSI, MP, classes préparatoires, sciences industrielles, SI, physique-chimie, informatique, python, graphes, bac maroc, exercices corrigés"
 header:
   overlay_color: "#1b2a41"
   actions:
-    - label: "Les grands classiques"
-      url: "/grands-classiques/"
-    - label: "Cours de MPSI"
+    - label: "Maths MPSI"
       url: "/mpsi/"
+    - label: "Maths MP"
+      url: "/mp/cours/"
+    - label: "SI MPSI / MP"
+      url: "/si/mpsi/"
+    - label: "Grands classiques"
+      url: "/grands-classiques/"
 feature_row:
   - title: "Mathématiques MPSI"
-    excerpt: "Le programme leçon par leçon : cours, TD, TD de calcul, devoir libre et devoir surveillé."
+    excerpt: "37 leçons complètes avec fiches Essentiel, Manuel de rédaction (rigueur, langue, Pólya), TD, TD de calcul, DL et DS corrigés."
     url: "/mpsi/"
-    btn_label: "Voir les leçons"
+    btn_label: "Accéder à la MPSI"
     btn_class: "btn--primary"
-  - title: "Les grands classiques"
-    excerpt: "99 problèmes corrigés en analyse, algèbre et arithmétique, algèbre bilinéaire, probabilités et dénombrement, séries et intégrales, chacun avec sa note historique."
+  - title: "Mathématiques MP"
+    excerpt: "32 fascicules de cours complets (démonstrations, exemples développés et exercices corrigés) accompagnés de 64 DL et DS corrigés."
+    url: "/mp/cours/"
+    btn_label: "Cours MP"
+    btn_class: "btn--primary"
+  - title: "Classiques & Problèmes"
+    excerpt: "99 grands classiques de MPSI (avec notes historiques et interprétations) et 57 problèmes de synthèse MPSI/MP classés par thème."
     url: "/grands-classiques/"
-    btn_label: "Voir les problèmes"
+    btn_label: "Voir les classiques"
     btn_class: "btn--primary"
-  - title: "Problèmes MPSI et MP"
-    excerpt: "57 problèmes en PDF, classés par thème, avec pour chacun un résumé de ce qu'il traite."
-    url: "/problemes-mpsi-mp/"
-    btn_label: "Voir les sujets"
-    btn_class: "btn--primary"
+feature_row2:
   - title: "Physique-chimie MPSI"
-    excerpt: "Mécanique, électricité, optique, thermodynamique, chimie : cours, TD, devoirs et TP."
+    excerpt: "30 leçons (mécanique, électricité, optique, thermodynamique, chimie) avec fiches Essentiel, TD, TD de calcul, DL/DS (concours français) et 16 TP."
     url: "/physique/"
     btn_label: "Voir la physique"
     btn_class: "btn--primary"
-feature_row2:
-  - title: "Sciences maths (BAC)"
-    excerpt: "Fiches de cours et exercices pour le baccalauréat marocain, section Sciences Mathématiques."
-    url: "/bac/"
-    btn_label: "Voir les fiches"
-    btn_class: "btn--inverse"
+  - title: "Sciences Industrielles — MPSI"
+    excerpt: "Guide visuel 3D des constituants, 9 livrets CPGE (SysML, SLCI/MCC, logique, GRAFCET, cinématique, conception, IA) et 45 TD/DL/DS corrigés."
+    url: "/si/mpsi/"
+    btn_label: "SI MPSI"
+    btn_class: "btn--primary"
+  - title: "Sciences Industrielles — MP"
+    excerpt: "7 livrets CPGE (PID/échantillonné, statique/hyperstatisme, dynamique/PFD, énergétique, RdM, synthèse CNC, IA) et 35 TD/DL/DS corrigés."
+    url: "/si/mp/"
+    btn_label: "SI MP"
+    btn_class: "btn--primary"
+feature_row3:
   - title: "Théorie des graphes"
-    excerpt: "Les notions et les résultats essentiels sur les graphes, en PDF."
+    excerpt: "13 chapitres autonomes (arbres, algorithmes, flots, coloration, planarité, méthode spectrale et probabiliste), avec TD, DL et DS corrigés."
     url: "/graphes/"
     btn_label: "Voir les graphes"
     btn_class: "btn--inverse"
-  - title: "Python"
-    excerpt: "Programmation en Python, avec les fichiers de code des TP."
+  - title: "Programmation en Python"
+    excerpt: "21 chapitres progressifs (bases, récursivité, tris, programmation dynamique, graphes, numpy, matplotlib, SQL), avec TD, DL, DS et 12 TP."
     url: "/python/"
     btn_label: "Voir Python"
     btn_class: "btn--inverse"
+  - title: "Sciences Maths (BAC)"
+    excerpt: "Fiches de cours et exercices corrigés pour le baccalauréat marocain, section Sciences Mathématiques."
+    url: "/bac/"
+    btn_label: "Voir le BAC"
+    btn_class: "btn--inverse"
 ---
 
-## Classes préparatoires
+## Mathématiques (MPSI & MP)
 
 {% include feature_row %}
 
-## Aussi sur le site
+Accès direct : [Devoirs MP (64 DL/DS)](/mp/devoirs/) · [Problèmes MPSI et MP par thème](/problemes-mpsi-mp/)
+
+## Physique-Chimie & Sciences de l'Ingénieur
 
 {% include feature_row id="feature_row2" %}
 
+## Informatique & BAC Sciences Maths
+
+{% include feature_row id="feature_row3" %}
+
 <div class="notice--warning" style="margin:1rem 0; padding:0.75rem 1rem">
-  <strong>Note :</strong> le site est en cours de construction ; certains documents PDF peuvent contenir des erreurs.
-  Toute correction est la bienvenue : <a href="mailto:nour.coding@gmail.com">nour.coding@gmail.com</a>.
+  <strong>Note :</strong> le site est enrichi régulièrement ; certains documents PDF peuvent contenir des coquilles.
+  Toute remarque ou correction est la bienvenue : <a href="mailto:nour.coding@gmail.com">nour.coding@gmail.com</a>.
 </div>
