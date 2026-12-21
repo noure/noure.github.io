@@ -15,6 +15,12 @@ main:
         url: /mp/devoirs/
   - title: "Physique"
     url: /physique/
+  - title: "SI"
+    children:
+      - title: "MPSI"
+        url: /si/mpsi/
+      - title: "MP"
+        url: /si/mp/
   - title: "Informatique"
     children:
       - title: "Graphes"
