@@ -9,18 +9,26 @@ main:
             url: /mp/cours/
           - title: "Devoirs"
             url: /mp/devoirs/
+          - title: "Concours blancs"
+            url: /mp/annales/
       - title: "Classiques"
         url: /grands-classiques/
       - title: "Problèmes"
         url: /problemes-mpsi-mp/
   - title: "Physique"
-    url: /physique/
+    children:
+      - title: "Cours et devoirs"
+        url: /physique/
+      - title: "Annales"
+        url: /physique/annales/
   - title: "SI"
     children:
       - title: "MPSI"
         url: /si/mpsi/
       - title: "MP"
         url: /si/mp/
+      - title: "Annales"
+        url: /si/annales/
   - title: "Informatique"
     children:
       - title: "Graphes"
