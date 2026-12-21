@@ -1,18 +1,20 @@
 main:
-  - title: "MPSI"
+  - title: "Maths"
     children:
-      - title: "Cours & TD"
-        url: /mpsi/
-      - title: "Classiques"
-        url: /grands-classiques/
-      - title: "Problèmes"
-        url: /problemes-mpsi-mp/
-  - title: "MP"
-    children:
-      - title: "Cours"
-        url: /mp/cours/
-      - title: "Devoirs"
-        url: /mp/devoirs/
+      - title: "MPSI"
+        children:
+          - title: "Cours & TD"
+            url: /mpsi/
+          - title: "Classiques"
+            url: /grands-classiques/
+          - title: "Problèmes"
+            url: /problemes-mpsi-mp/
+      - title: "MP"
+        children:
+          - title: "Cours"
+            url: /mp/cours/
+          - title: "Devoirs"
+            url: /mp/devoirs/
   - title: "Physique"
     url: /physique/
   - title: "SI"

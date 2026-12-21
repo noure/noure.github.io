@@ -2,27 +2,53 @@
   .greedy-nav, .greedy-nav .visible-links { overflow: visible; }
   .greedy-nav .visible-links li.has-dropdown { position: relative; }
   .greedy-nav .dropdown-toggle::after { content: " \25BE"; font-size: .8em; }
-  .greedy-nav .dropdown-menu {
-    display: none; position: absolute; top: 100%; left: 0; z-index: 30;
+  .greedy-nav .dropdown-menu,
+  .greedy-nav .subdropdown-menu {
+    display: none; position: absolute; z-index: 30;
     min-width: 11em; margin: 0; padding: .3em 0; list-style: none;
     background: #252a34; border: 1px solid #3d4144; border-radius: 4px;
     box-shadow: 0 4px 12px rgba(0,0,0,.4);
   }
-  .greedy-nav .dropdown-menu li { display: block; float: none; margin: 0; }
-  .greedy-nav .dropdown-menu a { display: block; padding: .5em 1em; white-space: nowrap; }
-  .greedy-nav .dropdown-menu a:before { display: none; }
+  .greedy-nav .dropdown-menu { top: 100%; left: 0; }
+  .greedy-nav .subdropdown-menu { top: -.3em; left: 100%; z-index: 35; }
+  .greedy-nav .dropdown-menu li,
+  .greedy-nav .subdropdown-menu li { display: block; float: none; margin: 0; position: relative; }
+  .greedy-nav .dropdown-menu a,
+  .greedy-nav .subdropdown-menu a { display: block; padding: .5em 1em; white-space: nowrap; }
+  .greedy-nav .dropdown-menu a:before,
+  .greedy-nav .subdropdown-menu a:before { display: none; }
+  .greedy-nav .subdropdown-toggle { display: flex !important; justify-content: space-between; align-items: center; }
+  .greedy-nav .subdropdown-toggle::after { content: "\25B8"; font-size: .8em; margin-left: .8em; }
   .greedy-nav .has-dropdown:hover > .dropdown-menu,
   .greedy-nav .has-dropdown:focus-within > .dropdown-menu,
   .greedy-nav .has-dropdown.open > .dropdown-menu { display: block; }
-  .greedy-nav .hidden-links .dropdown-menu {
+  .greedy-nav .has-subdropdown:hover > .subdropdown-menu,
+  .greedy-nav .has-subdropdown:focus-within > .subdropdown-menu,
+  .greedy-nav .has-subdropdown.open > .subdropdown-menu { display: block; }
+  .greedy-nav .hidden-links .dropdown-menu,
+  .greedy-nav .hidden-links .subdropdown-menu {
     display: block; position: static; background: none; border: 0; box-shadow: none; padding: 0 0 0 1em;
   }
 </style>
 <script>
   document.addEventListener("click", function (e) {
+    var sub = e.target.closest ? e.target.closest(".subdropdown-toggle") : null;
+    if (sub) {
+      e.preventDefault();
+      e.stopPropagation();
+      var parentSub = sub.parentNode;
+      document.querySelectorAll(".has-subdropdown.open").forEach(function (li) {
+        if (li !== parentSub) li.classList.remove("open");
+      });
+      parentSub.classList.toggle("open");
+      return;
+    }
     var t = e.target.closest ? e.target.closest(".dropdown-toggle") : null;
     document.querySelectorAll(".has-dropdown.open").forEach(function (li) {
       if (!t || li !== t.parentNode) li.classList.remove("open");
+    });
+    document.querySelectorAll(".has-subdropdown.open").forEach(function (li) {
+      li.classList.remove("open");
     });
     if (t) { e.preventDefault(); t.parentNode.classList.toggle("open"); }
   });
