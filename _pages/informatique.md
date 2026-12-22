@@ -8,7 +8,7 @@ toc: true
 toc_label: "Sommaire"
 ---
 
-Informatique des classes préparatoires, **programme marocain** : **25 chapitres** avec cours, TD, TP et devoirs libres, **12 devoirs surveillés**, **4 concours blancs** et les **annales corrigées** du CNC et de l'X. Les notions hors programme sont signalées dans les documents.
+Informatique des classes préparatoires, **programme marocain** : **25 chapitres** avec cours, TD, TP et devoirs libres, **12 devoirs surveillés**, **4 concours blancs** et les **annales du CNC et de l'X** (épreuves et corrigés). Les notions hors programme sont signalées dans les documents.
 
 Pour le lycée, voir [Python pour les lycéens](/python/). Pour approfondir les graphes, voir [Théorie des graphes](/graphes/).
 
@@ -58,34 +58,34 @@ Pour le lycée, voir [Python pour les lycéens](/python/). Pour approfondir les 
 
 ## Annales CNC (MP)
 
-| Année | Thème | Corrigé |
-|---|---|---|
-| 2026 | Forêts, feu de forêt, détection d'objets | [Corrigé](/assets/pdf/informatique/annales/CNC_2026_MP_Info.pdf) |
-| 2025 | Reconnaissance de chiffres, réduction d'image | [Corrigé](/assets/pdf/informatique/annales/CNC_2025_MP_Info.pdf) |
-| 2024 | Produit de matrices, segmentation d'image | [Corrigé](/assets/pdf/informatique/annales/CNC_2024_MP_Info.pdf) |
-| 2023 | Élections, interpolation de Newton, SHA-256 | [Corrigé](/assets/pdf/informatique/annales/CNC_2023_MP_Info.pdf) |
-| 2022 | Tennis, décomposition LU, sous-séquence commune | [Corrigé](/assets/pdf/informatique/annales/CNC_2022_MP_Info.pdf) |
-| 2021 | Épidémie, Covid-19, points les plus proches | [Corrigé](/assets/pdf/informatique/annales/CNC_2021_MP_Info.pdf) |
-| 2020 | Binomiaux, diffusion thermique, classement, carré magique | [Corrigé](/assets/pdf/informatique/annales/CNC_2020_MP_Info.pdf) |
-| 2019 | Médian, réseau social, grille binaire | [Corrigé](/assets/pdf/informatique/annales/CNC_2019_MP_Info.pdf) |
-| 2018 | Adams-Bashforth-Moulton et recherche de motifs dans l'ADN | [Corrigé](/assets/pdf/informatique/annales/CNC_2018_MP_Info.pdf) |
-| 2017 | Compression de fichiers, Huffman, Gauss-Jordan | [Corrigé](/assets/pdf/informatique/annales/CNC_2017_MP_Info.pdf) |
-| 2016 | Circuit RLC et chiffre de Vigenère | [Corrigé](/assets/pdf/informatique/annales/CNC_2016_MP_Info.pdf) |
-| 2015 | Trains, équation différentielle, notation postfixée | [Corrigé](/assets/pdf/informatique/annales/CNC_2015_MP_Info.pdf) |
+| Année | Thème | Épreuve | Corrigé |
+|---|---|---|---|
+| 2026 | Forêts, feu de forêt, détection d'objets | [Épreuve](/assets/pdf/informatique/epreuves/CNC_2026_MP_Info.pdf) | [Corrigé](/assets/pdf/informatique/annales/CNC_2026_MP_Info.pdf) |
+| 2025 | Reconnaissance de chiffres, réduction d'image | [Épreuve](/assets/pdf/informatique/epreuves/CNC_2025_MP_Info.pdf) | [Corrigé](/assets/pdf/informatique/annales/CNC_2025_MP_Info.pdf) |
+| 2024 | Produit de matrices, segmentation d'image | [Épreuve](/assets/pdf/informatique/epreuves/CNC_2024_MP_Info.pdf) | [Corrigé](/assets/pdf/informatique/annales/CNC_2024_MP_Info.pdf) |
+| 2023 | Élections, interpolation de Newton, SHA-256 | [Épreuve](/assets/pdf/informatique/epreuves/CNC_2023_MP_Info.pdf) | [Corrigé](/assets/pdf/informatique/annales/CNC_2023_MP_Info.pdf) |
+| 2022 | Tennis, décomposition LU, sous-séquence commune | [Épreuve](/assets/pdf/informatique/epreuves/CNC_2022_MP_Info.pdf) | [Corrigé](/assets/pdf/informatique/annales/CNC_2022_MP_Info.pdf) |
+| 2021 | Épidémie, Covid-19, points les plus proches | [Épreuve](/assets/pdf/informatique/epreuves/CNC_2021_MP_Info.pdf) | [Corrigé](/assets/pdf/informatique/annales/CNC_2021_MP_Info.pdf) |
+| 2020 | Binomiaux, diffusion thermique, classement, carré magique | [Épreuve](/assets/pdf/informatique/epreuves/CNC_2020_MP_Info.pdf) | [Corrigé](/assets/pdf/informatique/annales/CNC_2020_MP_Info.pdf) |
+| 2019 | Médian, réseau social, grille binaire | [Épreuve](/assets/pdf/informatique/epreuves/CNC_2019_MP_Info.pdf) | [Corrigé](/assets/pdf/informatique/annales/CNC_2019_MP_Info.pdf) |
+| 2018 | Adams-Bashforth-Moulton et recherche de motifs dans l'ADN | [Épreuve](/assets/pdf/informatique/epreuves/CNC_2018_MP_Info.pdf) | [Corrigé](/assets/pdf/informatique/annales/CNC_2018_MP_Info.pdf) |
+| 2017 | Compression de fichiers, Huffman, Gauss-Jordan | [Épreuve](/assets/pdf/informatique/epreuves/CNC_2017_MP_Info.pdf) | [Corrigé](/assets/pdf/informatique/annales/CNC_2017_MP_Info.pdf) |
+| 2016 | Circuit RLC et chiffre de Vigenère | [Épreuve](/assets/pdf/informatique/epreuves/CNC_2016_MP_Info.pdf) | [Corrigé](/assets/pdf/informatique/annales/CNC_2016_MP_Info.pdf) |
+| 2015 | Trains, équation différentielle, notation postfixée | [Épreuve](/assets/pdf/informatique/epreuves/CNC_2015_MP_Info.pdf) | [Corrigé](/assets/pdf/informatique/annales/CNC_2015_MP_Info.pdf) |
 
 ## Annales X (Informatique B)
 
-| Année | Thème | Corrigé |
-|---|---|---|
-| 2026 | Cycles et unification | [Corrigé](/assets/pdf/informatique/annales/X_2026_InfoB.pdf) |
-| 2025 | Le jeu de Röckse | [Corrigé](/assets/pdf/informatique/annales/X_2025_InfoB.pdf) |
-| 2024 | Logimage | [Corrigé](/assets/pdf/informatique/annales/X_2024_InfoB.pdf) |
-| 2023 | Gestion de versions de grands textes | [Corrigé](/assets/pdf/informatique/annales/X_2023_InfoB.pdf) |
-| 2022 | Spéléo-logique | [Corrigé](/assets/pdf/informatique/annales/X_2022_InfoB.pdf) |
-| 2021 | Allocateur dynamique de mémoire | [Corrigé](/assets/pdf/informatique/annales/X_2021_InfoB.pdf) |
-| 2019 | Tetris couleurs | [Corrigé](/assets/pdf/informatique/annales/X_2019_InfoB.pdf) |
-| 2018 | Opérateurs de l'algèbre relationnelle | [Corrigé](/assets/pdf/informatique/annales/X_2018_InfoB.pdf) |
-| 2017 | Intersection de deux ensembles de points | [Corrigé](/assets/pdf/informatique/annales/X_2017_InfoB.pdf) |
-| 2016 | Réseaux sociaux et coupe minimale | [Corrigé](/assets/pdf/informatique/annales/X_2016_InfoB.pdf) |
-| 2015 | Enveloppes convexes dans le plan | [Corrigé](/assets/pdf/informatique/annales/X_2015_InfoB.pdf) |
-| 2014 | Grands rectangles | [Corrigé](/assets/pdf/informatique/annales/X_2014_InfoB.pdf) |
+| Année | Thème | Épreuve | Corrigé |
+|---|---|---|---|
+| 2026 | Cycles et unification | [Épreuve](/assets/pdf/informatique/epreuves/X_2026_InfoB.pdf) | [Corrigé](/assets/pdf/informatique/annales/X_2026_InfoB.pdf) |
+| 2025 | Le jeu de Röckse | [Épreuve](/assets/pdf/informatique/epreuves/X_2025_InfoB.pdf) | [Corrigé](/assets/pdf/informatique/annales/X_2025_InfoB.pdf) |
+| 2024 | Logimage | [Épreuve](/assets/pdf/informatique/epreuves/X_2024_InfoB.pdf) | [Corrigé](/assets/pdf/informatique/annales/X_2024_InfoB.pdf) |
+| 2023 | Gestion de versions de grands textes | [Épreuve](/assets/pdf/informatique/epreuves/X_2023_InfoB.pdf) | [Corrigé](/assets/pdf/informatique/annales/X_2023_InfoB.pdf) |
+| 2022 | Spéléo-logique | [Épreuve](/assets/pdf/informatique/epreuves/X_2022_InfoB.pdf) | [Corrigé](/assets/pdf/informatique/annales/X_2022_InfoB.pdf) |
+| 2021 | Allocateur dynamique de mémoire | [Épreuve](/assets/pdf/informatique/epreuves/X_2021_InfoB.pdf) | [Corrigé](/assets/pdf/informatique/annales/X_2021_InfoB.pdf) |
+| 2019 | Tetris couleurs | [Épreuve](/assets/pdf/informatique/epreuves/X_2019_InfoB.pdf) | [Corrigé](/assets/pdf/informatique/annales/X_2019_InfoB.pdf) |
+| 2018 | Opérateurs de l'algèbre relationnelle | [Épreuve](/assets/pdf/informatique/epreuves/X_2018_InfoB.pdf) | [Corrigé](/assets/pdf/informatique/annales/X_2018_InfoB.pdf) |
+| 2017 | Intersection de deux ensembles de points | [Épreuve](/assets/pdf/informatique/epreuves/X_2017_InfoB.pdf) | [Corrigé](/assets/pdf/informatique/annales/X_2017_InfoB.pdf) |
+| 2016 | Réseaux sociaux et coupe minimale | [Épreuve](/assets/pdf/informatique/epreuves/X_2016_InfoB.pdf) | [Corrigé](/assets/pdf/informatique/annales/X_2016_InfoB.pdf) |
+| 2015 | Enveloppes convexes dans le plan | [Épreuve](/assets/pdf/informatique/epreuves/X_2015_InfoB.pdf) | [Corrigé](/assets/pdf/informatique/annales/X_2015_InfoB.pdf) |
+| 2014 | Grands rectangles | [Épreuve](/assets/pdf/informatique/epreuves/X_2014_InfoB.pdf) | [Corrigé](/assets/pdf/informatique/annales/X_2014_InfoB.pdf) |
