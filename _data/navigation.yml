@@ -31,9 +31,11 @@ main:
         url: /si/annales/
   - title: "Informatique"
     children:
+      - title: "CPGE MPSI / MP"
+        url: /informatique/
       - title: "Graphes"
         url: /graphes/
-      - title: "Python"
+      - title: "Python (lycée)"
         url: /python/
   - title: "BAC"
     url: /bac/

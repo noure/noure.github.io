@@ -1,10 +1,12 @@
 ---
 layout: single
-title: "Programmation en Python"
-description: "Cours de programmation en Python par chapitre avec TD, devoirs libres (DL), devoirs surveillés (DS) et TP corrigés."
+title: "Python pour les lycéens"
+description: "Python pour les lycéens : cours de programmation par chapitre avec TD, devoirs libres (DL), devoirs surveillés (DS) et TP corrigés."
 permalink: /python/
 classes: wide
 ---
+
+**Pour les lycéens.** En classes préparatoires, voir [Informatique CPGE](/informatique/).
 
 Cours complet en **21 chapitres**, chacun accompagné d'un **TD**, d'un **devoir libre (DL)** et d'un **devoir surveillé (DS)** corrigés en PDF.
 

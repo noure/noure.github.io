@@ -94,4 +94,5 @@ classes: wide
 - [Les grands classiques de MPSI : 99 problèmes corrigés](/grands-classiques/)
 - [Problèmes de MPSI et MP par thème](/problemes-mpsi-mp/)
 - [Théorie des graphes](/graphes/)
-- [Programmation en Python](/python/)
+- [Informatique CPGE (MPSI et MP)](/informatique/)
+- [Python pour les lycéens](/python/)
